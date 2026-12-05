@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "plugins": [
+    {
+      "id": "huangguo",
+      "name": "Huangguo 黄果短剧",
+      "version": "1.0.0",
+      "type": "shortfilm",
+      "baseUrl": "https://huangguoai.com",
+      "scriptUrl": "https://raw.githubusercontent.com/USER/REPO/main/huangguo_vax.js"
+    }
+  ]
+}
