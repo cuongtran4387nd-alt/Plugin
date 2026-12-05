@@ -13,11 +13,12 @@ function getManifest() {
     return JSON.stringify({
         "id": "huangguo",
         "name": "Huangguo 黄果短剧",
-        "version": "1.0.0",
+        "version": "1.1.0",
         "baseUrl": BASEURL,
         "referrer": BASEURL + "/",
         "isEnabled": true,
         "type": "shortfilm",
+        "playerType": "embedtoexoplay",
         "author": "converted"
     });
 }
@@ -219,6 +220,7 @@ function parseListResponse(html, apiUrl) {
         if (body.replace(/^\s+/, "").charAt(0) === "{") return parseListJson(body);
         return parseListHtml(body);
     } catch (e) {
+        log("huangguo parseList loi: " + e);
         return listResult([], false);
     }
 }
@@ -289,7 +291,38 @@ function emptyPlay() {
     return JSON.stringify({ "url": "", "isEmbed": false, "headers": {} });
 }
 
-// Link phát có chữ ký hết hạn: luôn gọi lại API playback mỗi lần phát.
+// Mã JS chạy trong WebView ngầm của vax (Custom-Js). Không dùng comment // vì app nén về 1 dòng.
+// Cách 1: gọi API playback ngay trong trang (đúng cookie, Origin, Referer) rồi gửi m3u8 + header CDN về app.
+// Cách 2 (dự phòng sau 1.5s): bắt request .m3u8 của chính trình phát của trang, kèm header đã đặt.
+function buildSnifferJs(id, ep) {
+    var code = "(function(){"
+    + "if(window.__hg_sniffer){return;}window.__hg_sniffer=true;"
+    + "var sent=false;var vid=" + JSON.stringify(String(id)) + ";var ep=" + JSON.stringify(String(ep)) + ";"
+    + "function absu(u){try{return new URL(String(u),location.href).href;}catch(e){return String(u);}}"
+    + "function baseH(){return {'Referer':location.href,'User-Agent':navigator.userAgent};}"
+    + "function bridge(u,h){if(sent||!u){return;}sent=true;var b=window.SnifferBridge;"
+    + "if(b&&typeof b.play==='function'){if(typeof b.log==='function'){b.log('Huangguo play: '+u);}b.play(u,JSON.stringify(h));}}"
+    + "function fromApi(){try{fetch('/api/videos/'+vid+'/episodes/'+ep+'/playback',{method:'POST',credentials:'include',"
+    + "headers:{'Content-Type':'application/json','Accept':'application/json'},body:'{}'})"
+    + ".then(function(r){return r.json();})"
+    + ".then(function(j){var d=j&&j.data;var u=d&&d.streams&&d.streams.main;"
+    + "if(!u){if(window.SnifferBridge&&window.SnifferBridge.log){window.SnifferBridge.log('Huangguo API khong co streams.main');}return;}"
+    + "var h=baseH();var c=d.cdn;"
+    + "if(c&&c.m3u8Enabled&&c.authKey==='x-cdn-auth'&&c.authValue){h['x-cdn-auth']=String(c.authValue);h['x-cdn-app']=String(c.app);}"
+    + "bridge(u,h);})"
+    + ".catch(function(e){if(window.SnifferBridge&&window.SnifferBridge.log){window.SnifferBridge.log('Huangguo API loi: '+e);}});}catch(e){}}"
+    + "var xo=XMLHttpRequest.prototype.open,xs=XMLHttpRequest.prototype.setRequestHeader,xd=XMLHttpRequest.prototype.send;"
+    + "XMLHttpRequest.prototype.open=function(m,u){this.__hgu=String(u);this.__hgh={};return xo.apply(this,arguments);};"
+    + "XMLHttpRequest.prototype.setRequestHeader=function(k,v){if(this.__hgh){this.__hgh[k]=v;}return xs.apply(this,arguments);};"
+    + "XMLHttpRequest.prototype.send=function(){var u=this.__hgu||'';"
+    + "if(u.toLowerCase().indexOf('.m3u8')>-1){var h=baseH();for(var k in this.__hgh){h[k]=this.__hgh[k];}"
+    + "setTimeout(function(){bridge(absu(u),h);},1500);}return xd.apply(this,arguments);};"
+    + "setTimeout(fromApi,200);setTimeout(function(){if(!sent){fromApi();}},2500);"
+    + "})();";
+    return code;
+}
+
+// Phát: mở trang tập trong WebView ngầm (như phimngan_net) để Custom-Js lấy link m3u8.
 function parseDetailResponse(html, apiUrl, datasend) {
     try {
         var id = workIdOf(apiUrl);
@@ -297,39 +330,19 @@ function parseDetailResponse(html, apiUrl, datasend) {
         var em = /ep=(\d+)/.exec(mode);
         var ep = em ? em[1] : "1";
         if (!id) return emptyPlay();
-
-        var res = httpRequest(BASEURL + "/api/videos/" + id + "/episodes/" + ep + "/playback", {
-            "method": "POST",
-            "headers": {
-                "Referer": BASEURL + "/",
-                "Origin": BASEURL,
-                "Content-Type": "application/json",
-                "Accept": "application/json",
-                "User-Agent": UA
-            },
-            "body": "{}"
-        });
-        if (!res || !res.body) return emptyPlay();
-        var payload = JSON.parse(res.body);
-        var data = payload && payload.data;
-        if (!payload || Number(payload.status) !== 1 || !data) return emptyPlay();
-        var stream = data.streams && data.streams.main;
-        if (!stream || !/^https?:\/\//i.test(stream)) return emptyPlay();
-
-        var headers = { "Referer": BASEURL + "/", "User-Agent": UA };
-        var cdn = data.cdn;
-        if (cdn && cdn.m3u8Enabled && cdn.authKey === "x-cdn-auth" && cdn.authValue &&
-            /^[0-9]{1,12}$/.test(String(cdn.app))) {
-            headers["x-cdn-auth"] = String(cdn.authValue);
-            headers["x-cdn-app"] = String(cdn.app);
-        }
+        var pageUrl = BASEURL + "/video/" + id + "/" + (ep === "1" ? "" : "ep-" + ep + "/");
         return JSON.stringify({
-            "url": stream,
-            "isEmbed": false,
-            "mimeType": "application/x-mpegURL",
-            "headers": headers
+            "url": pageUrl,
+            "isEmbed": true,
+            "headers": {
+                "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+                "Referer": BASEURL + "/",
+                "Block-Ads": "true",
+                "Custom-Js": buildSnifferJs(id, ep)
+            }
         });
     } catch (e) {
+        log("huangguo parseDetailResponse loi: " + e);
         return emptyPlay();
     }
 }
