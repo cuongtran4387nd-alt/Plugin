@@ -1,0 +1,443 @@
+{
+  "version": 1,
+  "plugins": [
+    {
+      "id": "src_01_1phim23_plugin",
+      "name": "1phim23_plugin",
+      "version": "1.0.0",
+      "scriptUrl": "https://raw.githubusercontent.com/cuongtran4387nd-alt/Plugin/main/1phim23_plugin.js"
+    },
+    {
+      "id": "src_02_4kmovieht_plugin",
+      "name": "4KMovieHT_plugin",
+      "version": "1.0.0",
+      "scriptUrl": "https://raw.githubusercontent.com/cuongtran4387nd-alt/Plugin/main/4KMovieHT_plugin.js"
+    },
+    {
+      "id": "src_03_animevvht_plugin",
+      "name": "AnimeVVHT_plugin",
+      "version": "1.0.0",
+      "scriptUrl": "https://raw.githubusercontent.com/cuongtran4387nd-alt/Plugin/main/AnimeVVHT_plugin.js"
+    },
+    {
+      "id": "src_04_animehay09new_plugin",
+      "name": "Animehay09New_plugin",
+      "version": "1.0.0",
+      "scriptUrl": "https://raw.githubusercontent.com/cuongtran4387nd-alt/Plugin/main/Animehay09New_plugin.js"
+    },
+    {
+      "id": "src_05_animet_plugin",
+      "name": "Animet_plugin",
+      "version": "1.0.0",
+      "scriptUrl": "https://raw.githubusercontent.com/cuongtran4387nd-alt/Plugin/main/Animet_plugin.js"
+    },
+    {
+      "id": "src_06_animie47new_plugin",
+      "name": "Animie47New_plugin",
+      "version": "1.0.0",
+      "scriptUrl": "https://raw.githubusercontent.com/cuongtran4387nd-alt/Plugin/main/Animie47New_plugin.js"
+    },
+    {
+      "id": "src_07_backup1_plugin",
+      "name": "Backup1_plugin",
+      "version": "1.0.0",
+      "scriptUrl": "https://raw.githubusercontent.com/cuongtran4387nd-alt/Plugin/main/Backup1_plugin.js"
+    },
+    {
+      "id": "src_08_backup2_plugin",
+      "name": "Backup2_plugin",
+      "version": "1.0.0",
+      "scriptUrl": "https://raw.githubusercontent.com/cuongtran4387nd-alt/Plugin/main/Backup2_plugin.js"
+    },
+    {
+      "id": "src_09_backup3_plugin",
+      "name": "Backup3_plugin",
+      "version": "1.0.0",
+      "scriptUrl": "https://raw.githubusercontent.com/cuongtran4387nd-alt/Plugin/main/Backup3_plugin.js"
+    },
+    {
+      "id": "src_10_backup4_plugin",
+      "name": "Backup4_plugin",
+      "version": "1.0.0",
+      "scriptUrl": "https://raw.githubusercontent.com/cuongtran4387nd-alt/Plugin/main/Backup4_plugin.js"
+    },
+    {
+      "id": "src_11_bilibili_plugins",
+      "name": "Bilibili_plugins",
+      "version": "1.0.0",
+      "scriptUrl": "https://raw.githubusercontent.com/cuongtran4387nd-alt/Plugin/main/Bilibili_plugins.js"
+    },
+    {
+      "id": "src_12_bilutv_plugin",
+      "name": "Bilutv_plugin",
+      "version": "1.0.0",
+      "scriptUrl": "https://raw.githubusercontent.com/cuongtran4387nd-alt/Plugin/main/Bilutv_plugin.js"
+    },
+    {
+      "id": "src_13_clbphimxua_plugins",
+      "name": "CLBphimxua_plugins",
+      "version": "1.0.0",
+      "scriptUrl": "https://raw.githubusercontent.com/cuongtran4387nd-alt/Plugin/main/CLBphimxua_plugins.js"
+    },
+    {
+      "id": "src_14_cartoon_plugins",
+      "name": "Cartoon_plugins",
+      "version": "1.0.0",
+      "scriptUrl": "https://raw.githubusercontent.com/cuongtran4387nd-alt/Plugin/main/Cartoon_plugins.js"
+    },
+    {
+      "id": "src_15_dramabox_plugin",
+      "name": "Dramabox_plugin",
+      "version": "1.0.0",
+      "scriptUrl": "https://raw.githubusercontent.com/cuongtran4387nd-alt/Plugin/main/Dramabox_plugin.js"
+    },
+    {
+      "id": "src_16_film1_plugin",
+      "name": "Film1_plugin",
+      "version": "1.0.0",
+      "scriptUrl": "https://raw.githubusercontent.com/cuongtran4387nd-alt/Plugin/main/Film1_plugin.js"
+    },
+    {
+      "id": "src_17_film3_plugin",
+      "name": "Film3_plugin",
+      "version": "1.0.0",
+      "scriptUrl": "https://raw.githubusercontent.com/cuongtran4387nd-alt/Plugin/main/Film3_plugin.js"
+    },
+    {
+      "id": "src_18_film4_plugin",
+      "name": "Film4_plugin",
+      "version": "1.0.0",
+      "scriptUrl": "https://raw.githubusercontent.com/cuongtran4387nd-alt/Plugin/main/Film4_plugin.js"
+    },
+    {
+      "id": "src_19_film5_plugin",
+      "name": "Film5_plugin",
+      "version": "1.0.0",
+      "scriptUrl": "https://raw.githubusercontent.com/cuongtran4387nd-alt/Plugin/main/Film5_plugin.js"
+    },
+    {
+      "id": "src_20_gamelx_plugin",
+      "name": "GameLX_plugin",
+      "version": "1.0.0",
+      "scriptUrl": "https://raw.githubusercontent.com/cuongtran4387nd-alt/Plugin/main/GameLX_plugin.js"
+    },
+    {
+      "id": "src_21_goatednew_plugin",
+      "name": "Goatednew_plugin",
+      "version": "1.0.0",
+      "scriptUrl": "https://raw.githubusercontent.com/cuongtran4387nd-alt/Plugin/main/Goatednew_plugin.js"
+    },
+    {
+      "id": "src_22_hdvnn_plugin",
+      "name": "HDVNN_plugin",
+      "version": "1.0.0",
+      "scriptUrl": "https://raw.githubusercontent.com/cuongtran4387nd-alt/Plugin/main/HDVNN_plugin.js"
+    },
+    {
+      "id": "src_23_hh3dnew_plugin",
+      "name": "HH3DNew_plugin",
+      "version": "1.0.0",
+      "scriptUrl": "https://raw.githubusercontent.com/cuongtran4387nd-alt/Plugin/main/HH3DNew_plugin.js"
+    },
+    {
+      "id": "src_24_hoathinh3_plugin",
+      "name": "Hoathinh3_plugin",
+      "version": "1.0.0",
+      "scriptUrl": "https://raw.githubusercontent.com/cuongtran4387nd-alt/Plugin/main/Hoathinh3_plugin.js"
+    },
+    {
+      "id": "src_25_netshort_plugin",
+      "name": "Netshort_plugin",
+      "version": "1.0.0",
+      "scriptUrl": "https://raw.githubusercontent.com/cuongtran4387nd-alt/Plugin/main/Netshort_plugin.js"
+    },
+    {
+      "id": "src_26_nguoncapknew_plugin",
+      "name": "NguoncApknew_plugin",
+      "version": "1.0.0",
+      "scriptUrl": "https://raw.githubusercontent.com/cuongtran4387nd-alt/Plugin/main/NguoncApknew_plugin.js"
+    },
+    {
+      "id": "src_27_nguoncht_plugin",
+      "name": "NguoncHT_plugin",
+      "version": "1.0.0",
+      "scriptUrl": "https://raw.githubusercontent.com/cuongtran4387nd-alt/Plugin/main/NguoncHT_plugin.js"
+    },
+    {
+      "id": "src_28_onflixht_plugin",
+      "name": "OnflixHT_plugin",
+      "version": "1.0.0",
+      "scriptUrl": "https://raw.githubusercontent.com/cuongtran4387nd-alt/Plugin/main/OnflixHT_plugin.js"
+    },
+    {
+      "id": "src_29_phimbom_plugin",
+      "name": "PhimBom_plugin",
+      "version": "1.0.0",
+      "scriptUrl": "https://raw.githubusercontent.com/cuongtran4387nd-alt/Plugin/main/PhimBom_plugin.js"
+    },
+    {
+      "id": "src_30_phimfunht_plugin",
+      "name": "PhimfunHT_plugin",
+      "version": "1.0.0",
+      "scriptUrl": "https://raw.githubusercontent.com/cuongtran4387nd-alt/Plugin/main/PhimfunHT_plugin.js"
+    },
+    {
+      "id": "src_31_phimhayokht_plugin",
+      "name": "PhimhayOKHT_plugin",
+      "version": "1.0.0",
+      "scriptUrl": "https://raw.githubusercontent.com/cuongtran4387nd-alt/Plugin/main/PhimhayOKHT_plugin.js"
+    },
+    {
+      "id": "src_32_rophim_plugin",
+      "name": "Rophim_plugin",
+      "version": "1.0.0",
+      "scriptUrl": "https://raw.githubusercontent.com/cuongtran4387nd-alt/Plugin/main/Rophim_plugin.js"
+    },
+    {
+      "id": "src_33_shortflixupda_plugin",
+      "name": "Shortflixupda_plugin",
+      "version": "1.0.0",
+      "scriptUrl": "https://raw.githubusercontent.com/cuongtran4387nd-alt/Plugin/main/Shortflixupda_plugin.js"
+    },
+    {
+      "id": "src_34_shortmax_plugin",
+      "name": "Shortmax_plugin",
+      "version": "1.0.0",
+      "scriptUrl": "https://raw.githubusercontent.com/cuongtran4387nd-alt/Plugin/main/Shortmax_plugin.js"
+    },
+    {
+      "id": "src_35_sportseng_plugin",
+      "name": "SportsEng_plugin",
+      "version": "1.0.0",
+      "scriptUrl": "https://raw.githubusercontent.com/cuongtran4387nd-alt/Plugin/main/SportsEng_plugin.js"
+    },
+    {
+      "id": "src_36_thethao_plugin",
+      "name": "Thethao_plugin",
+      "version": "1.0.0",
+      "scriptUrl": "https://raw.githubusercontent.com/cuongtran4387nd-alt/Plugin/main/Thethao_plugin.js"
+    },
+    {
+      "id": "src_37_thieunhi_plugin",
+      "name": "Thieunhi_plugin",
+      "version": "1.0.0",
+      "scriptUrl": "https://raw.githubusercontent.com/cuongtran4387nd-alt/Plugin/main/Thieunhi_plugin.js"
+    },
+    {
+      "id": "src_38_vaxtv_plugins",
+      "name": "VAXTV_plugins",
+      "version": "1.0.0",
+      "scriptUrl": "https://raw.githubusercontent.com/cuongtran4387nd-alt/Plugin/main/VAXTV_plugins.js"
+    },
+    {
+      "id": "src_39_vn2cfilm_plugin",
+      "name": "VN2Cfilm_plugin",
+      "version": "1.0.0",
+      "scriptUrl": "https://raw.githubusercontent.com/cuongtran4387nd-alt/Plugin/main/VN2Cfilm_plugin.js"
+    },
+    {
+      "id": "src_40_vicdn_plugin",
+      "name": "VicDN_plugin",
+      "version": "1.0.0",
+      "scriptUrl": "https://raw.githubusercontent.com/cuongtran4387nd-alt/Plugin/main/VicDN_plugin.js"
+    },
+    {
+      "id": "src_41_vidgodnew_plugin",
+      "name": "Vidgodnew_plugin",
+      "version": "1.0.0",
+      "scriptUrl": "https://raw.githubusercontent.com/cuongtran4387nd-alt/Plugin/main/Vidgodnew_plugin.js"
+    },
+    {
+      "id": "src_42_vsmovht_plugin",
+      "name": "VsmovHT_plugin",
+      "version": "1.0.0",
+      "scriptUrl": "https://raw.githubusercontent.com/cuongtran4387nd-alt/Plugin/main/VsmovHT_plugin.js"
+    },
+    {
+      "id": "src_43_xem20_plugin",
+      "name": "Xem20_plugin",
+      "version": "1.0.0",
+      "scriptUrl": "https://raw.githubusercontent.com/cuongtran4387nd-alt/Plugin/main/Xem20_plugin.js"
+    },
+    {
+      "id": "src_44_yinitv_plugin",
+      "name": "YiniTV_plugin",
+      "version": "1.0.0",
+      "scriptUrl": "https://raw.githubusercontent.com/cuongtran4387nd-alt/Plugin/main/YiniTV_plugin.js"
+    },
+    {
+      "id": "src_45_animet_plugin",
+      "name": "animet_plugin",
+      "version": "1.0.0",
+      "scriptUrl": "https://raw.githubusercontent.com/cuongtran4387nd-alt/Plugin/main/animet_plugin.js"
+    },
+    {
+      "id": "src_46_cityphim_plugin",
+      "name": "cityphim_plugin",
+      "version": "1.0.0",
+      "scriptUrl": "https://raw.githubusercontent.com/cuongtran4387nd-alt/Plugin/main/cityphim_plugin.js"
+    },
+    {
+      "id": "src_47_danet_plugin",
+      "name": "danet_plugin",
+      "version": "1.0.0",
+      "scriptUrl": "https://raw.githubusercontent.com/cuongtran4387nd-alt/Plugin/main/danet_plugin.js"
+    },
+    {
+      "id": "src_48_dexter_plugin",
+      "name": "dexter_plugin",
+      "version": "1.0.0",
+      "scriptUrl": "https://raw.githubusercontent.com/cuongtran4387nd-alt/Plugin/main/dexter_plugin.js"
+    },
+    {
+      "id": "src_49_fastscan_plugin",
+      "name": "fastscan_plugin",
+      "version": "1.0.0",
+      "scriptUrl": "https://raw.githubusercontent.com/cuongtran4387nd-alt/Plugin/main/fastscan_plugin.js"
+    },
+    {
+      "id": "src_50_film2_plugin",
+      "name": "film2_plugin",
+      "version": "1.0.0",
+      "scriptUrl": "https://raw.githubusercontent.com/cuongtran4387nd-alt/Plugin/main/film2_plugin.js"
+    },
+    {
+      "id": "src_51_film4k_plugin",
+      "name": "film4K_plugin",
+      "version": "1.0.0",
+      "scriptUrl": "https://raw.githubusercontent.com/cuongtran4387nd-alt/Plugin/main/film4K_plugin.js"
+    },
+    {
+      "id": "src_52_freereels_plugin",
+      "name": "freereels_plugin",
+      "version": "1.0.0",
+      "scriptUrl": "https://raw.githubusercontent.com/cuongtran4387nd-alt/Plugin/main/freereels_plugin.js"
+    },
+    {
+      "id": "src_53_hh1_plugin",
+      "name": "hh1_plugin",
+      "version": "1.0.0",
+      "scriptUrl": "https://raw.githubusercontent.com/cuongtran4387nd-alt/Plugin/main/hh1_plugin.js"
+    },
+    {
+      "id": "src_54_hhpanda_plugin",
+      "name": "hhpanda_plugin",
+      "version": "1.0.0",
+      "scriptUrl": "https://raw.githubusercontent.com/cuongtran4387nd-alt/Plugin/main/hhpanda_plugin.js"
+    },
+    {
+      "id": "src_55_huangguo_vax",
+      "name": "huangguo vax",
+      "version": "1.0.0",
+      "scriptUrl": "https://raw.githubusercontent.com/cuongtran4387nd-alt/Plugin/main/huangguo%20vax.js"
+    },
+    {
+      "id": "src_56_huangguo_vax",
+      "name": "huangguo_vax",
+      "version": "1.0.0",
+      "scriptUrl": "https://raw.githubusercontent.com/cuongtran4387nd-alt/Plugin/main/huangguo_vax.js"
+    },
+    {
+      "id": "src_57_kkphim_plugin",
+      "name": "kkphim_plugin",
+      "version": "1.0.0",
+      "scriptUrl": "https://raw.githubusercontent.com/cuongtran4387nd-alt/Plugin/main/kkphim_plugin.js"
+    },
+    {
+      "id": "src_58_langlangson_plugin",
+      "name": "langlangson_plugin",
+      "version": "1.0.0",
+      "scriptUrl": "https://raw.githubusercontent.com/cuongtran4387nd-alt/Plugin/main/langlangson_plugin.js"
+    },
+    {
+      "id": "src_59_mephimngan_plugin",
+      "name": "mephimngan_plugin",
+      "version": "1.0.0",
+      "scriptUrl": "https://raw.githubusercontent.com/cuongtran4387nd-alt/Plugin/main/mephimngan_plugin.js"
+    },
+    {
+      "id": "src_60_phimchill_plugin",
+      "name": "phimchill_plugin",
+      "version": "1.0.0",
+      "scriptUrl": "https://raw.githubusercontent.com/cuongtran4387nd-alt/Plugin/main/phimchill_plugin.js"
+    },
+    {
+      "id": "src_61_phimfun_plugin",
+      "name": "phimfun_plugin",
+      "version": "1.0.0",
+      "scriptUrl": "https://raw.githubusercontent.com/cuongtran4387nd-alt/Plugin/main/phimfun_plugin.js"
+    },
+    {
+      "id": "src_62_phimnet_plugin",
+      "name": "phimnet_plugin",
+      "version": "1.0.0",
+      "scriptUrl": "https://raw.githubusercontent.com/cuongtran4387nd-alt/Plugin/main/phimnet_plugin.js"
+    },
+    {
+      "id": "src_63_phimnganvax",
+      "name": "phimnganVax",
+      "version": "1.0.0",
+      "scriptUrl": "https://raw.githubusercontent.com/cuongtran4387nd-alt/Plugin/main/phimnganVax.js"
+    },
+    {
+      "id": "src_64_phimngannet2_plugin",
+      "name": "phimngannet2_plugin",
+      "version": "1.0.0",
+      "scriptUrl": "https://raw.githubusercontent.com/cuongtran4387nd-alt/Plugin/main/phimngannet2_plugin.js"
+    },
+    {
+      "id": "src_65_phimngannet_plugin",
+      "name": "phimngannet_plugin",
+      "version": "1.0.0",
+      "scriptUrl": "https://raw.githubusercontent.com/cuongtran4387nd-alt/Plugin/main/phimngannet_plugin.js"
+    },
+    {
+      "id": "src_66_pinedrama_plugin",
+      "name": "pinedrama_plugin",
+      "version": "1.0.0",
+      "scriptUrl": "https://raw.githubusercontent.com/cuongtran4387nd-alt/Plugin/main/pinedrama_plugin.js"
+    },
+    {
+      "id": "src_67_rockystream_plugin",
+      "name": "rockystream_plugin",
+      "version": "1.0.0",
+      "scriptUrl": "https://raw.githubusercontent.com/cuongtran4387nd-alt/Plugin/main/rockystream_plugin.js"
+    },
+    {
+      "id": "src_68_saigonfilm_plugin",
+      "name": "saigonfilm_plugin",
+      "version": "1.0.0",
+      "scriptUrl": "https://raw.githubusercontent.com/cuongtran4387nd-alt/Plugin/main/saigonfilm_plugin.js"
+    },
+    {
+      "id": "src_69_suutamphim_plugin",
+      "name": "suutamphim_plugin",
+      "version": "1.0.0",
+      "scriptUrl": "https://raw.githubusercontent.com/cuongtran4387nd-alt/Plugin/main/suutamphim_plugin.js"
+    },
+    {
+      "id": "src_70_tutientv_plugin",
+      "name": "tutientv_plugin",
+      "version": "1.0.0",
+      "scriptUrl": "https://raw.githubusercontent.com/cuongtran4387nd-alt/Plugin/main/tutientv_plugin.js"
+    },
+    {
+      "id": "src_71_xinktest_plugin",
+      "name": "xinkTest_plugin",
+      "version": "1.0.0",
+      "scriptUrl": "https://raw.githubusercontent.com/cuongtran4387nd-alt/Plugin/main/xinkTest_plugin.js"
+    },
+    {
+      "id": "src_72_youtubefilm_plugin",
+      "name": "youtubefilm_plugin",
+      "version": "1.0.0",
+      "scriptUrl": "https://raw.githubusercontent.com/cuongtran4387nd-alt/Plugin/main/youtubefilm_plugin.js"
+    },
+    {
+      "id": "src_73_zophim_plugin",
+      "name": "zophim_plugin",
+      "version": "1.0.0",
+      "scriptUrl": "https://raw.githubusercontent.com/cuongtran4387nd-alt/Plugin/main/zophim_plugin.js"
+    }
+  ]
+}
