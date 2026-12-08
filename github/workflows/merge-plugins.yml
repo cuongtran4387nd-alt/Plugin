@@ -1,0 +1,87 @@
+
+name: Create plugins-all.json
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  merge:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Merge plugin catalogs
+        run: |
+          node <<'NODE'
+          const fs = require('fs');
+
+          const files = [
+            'plugins.json',
+            'plugins_x.json',
+            'mrcpro.json'
+          ];
+
+          let allPlugins = [];
+
+          for (const file of files) {
+            if (!fs.existsSync(file)) {
+              throw new Error(`Missing file: ${file}`);
+            }
+
+            const data = JSON.parse(
+              fs.readFileSync(file, 'utf8')
+            );
+
+            if (!Array.isArray(data.plugins)) {
+              throw new Error(`${file}: plugins must be an array`);
+            }
+
+            console.log(`${file}: ${data.plugins.length} plugins`);
+            allPlugins.push(...data.plugins);
+          }
+
+          const ids = allPlugins.map(p => p.id);
+          const urls = allPlugins.map(p => p.scriptUrl);
+
+          if (ids.some(id => !id)) {
+            throw new Error('A plugin is missing its ID');
+          }
+
+          if (urls.some(url => !url)) {
+            throw new Error('A plugin is missing its scriptUrl');
+          }
+
+          if (new Set(ids).size !== ids.length) {
+            throw new Error('Duplicate plugin IDs detected');
+          }
+
+          if (new Set(urls).size !== urls.length) {
+            throw new Error('Duplicate script URLs detected');
+          }
+
+          const output = {
+            version: 1,
+            plugins: allPlugins
+          };
+
+          fs.writeFileSync(
+            'plugins-all.json',
+            JSON.stringify(output, null, 2) + '\n',
+            'utf8'
+          );
+
+          console.log(`Total plugins: ${allPlugins.length}`);
+          console.log('Created plugins-all.json');
+          NODE
+
+      - name: Upload generated JSON
+        uses: actions/upload-artifact@v4
+        with:
+          name: plugins-all
+          path: plugins-all.json
+          retention-days: 1
